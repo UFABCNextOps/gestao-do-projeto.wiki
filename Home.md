@@ -7,6 +7,8 @@
 
 # Horários
 ## Grupo CI/CD
+- [Henrique Augusto de Oliveira](https://github.com/UFABCNextOps/gestao-do-projeto/wiki/Henrique-Augusto-Oliveira):
+Segunda, Quarta e Sexta das 19h30 às 23h, Terça e Quinta das 20h às 23h
 - [Kleverson Nascimento](https://github.com/UFABCNextOps/gestao-do-projeto/wiki/Kleverson-Nascimento):
 Segunda das 19h às 23h, Quinta das 19h às 21h
 
