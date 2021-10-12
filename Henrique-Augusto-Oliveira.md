@@ -1,2 +1,2 @@
 ## Sprint 1
-- Definição das tasks
+- Estudo de funcionamento e implementação do Github Actions
