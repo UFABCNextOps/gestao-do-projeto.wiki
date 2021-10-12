@@ -5,10 +5,9 @@
 - [Kleverson Nascimento](https://github.com/UFABCNextOps/gestao-do-projeto/wiki/Kleverson-Nascimento)
 - [Vitor Diricio](https://github.com/UFABCNextOps/gestao-do-projeto/wiki/Vitor-Diricio)
 
-#Horários
+# Horários
 ## Grupo CI/CD
 - [Kleverson Nascimento](https://github.com/UFABCNextOps/gestao-do-projeto/wiki/Kleverson-Nascimento):
-Segunda das 19h às 23h
-Quinta das 19h às 21h
+Segunda das 19h às 23h, Quinta das 19h às 21h
 
 ## Grupo testes unitários
