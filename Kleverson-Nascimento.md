@@ -5,5 +5,5 @@
 
 ## Sprint 2
 - Criação de Pull request template
-- Correção de todos os problemas de lint atuais do projeto
-- Criação dos primeiros unit tests
+- Correção dos problemas de lint do projeto & adição no CI
+- Criação de unit tests para calculo de coeficientes & adição no CI
