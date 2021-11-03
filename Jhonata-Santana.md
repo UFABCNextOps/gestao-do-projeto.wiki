@@ -1,2 +1,5 @@
 ## Sprint 1
-- Após definição do Github Actions como ferramenta de CI/CD, será feito um estudo de como utilizá-lo e como é implementado em projetos.
+- Definição da ferramenta de CI/CD: Github Actions. Realizaremos um estudo de como implementar e usar em projetos.
+
+## Sprint 2
+- Análise de algoritmos e Validação de testes.
