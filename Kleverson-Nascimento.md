@@ -7,3 +7,6 @@
 - Criação de Pull request template
 - Correção dos problemas de lint do projeto & adição no CI
 - Criação de unit tests para calculo de coeficientes & adição no CI
+
+## Sprint 3
+- Criação de unit tests para as funções `duration`, `slugify` e `toNumber`
