@@ -5,3 +5,6 @@
 - Criar README para o projeto do UFABC NEXT - Server (https://trello.com/c/MF419cVD/8-criar-readme-para-o-projeto-get-started)
 - Execução do projeto local para os primeiros testes unitários
 - Criação e revisão do teste unitário helpers/season (https://trello.com/c/dPoESRqz/4-adicionar-unit-para-helpers-season-findideais)
+- Conversa com o Vitor e o Felipe a respeito de Javascript, visto que estava sendo uma dificuldade minha para elaboração dos testes. 
+
+## Sprint 3
