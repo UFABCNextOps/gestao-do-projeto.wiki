@@ -10,3 +10,6 @@
 
 ## Sprint 3
 - Criação de unit tests para as funções `duration`, `slugify` e `toNumber`
+
+## Sprint 4
+- Criação de unit tests para validar as informações dos professores capturadas nas disciplinas
