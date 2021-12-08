@@ -15,15 +15,13 @@
 - Bugs gerais que impossibilitavam testes unitários no repositório
 - Padrão para testes unitários
 - Tag de build no README.md
-- Configurar lint no projeto
 
 ### Ciclo 2
 - Resolver testes que já existiam e não funcionavam
+- Configuração dos testes unitários no github actions
+- Configuração do lint no github actions
 - Teste unitário: GET /v1/users/info (retorna informações do usuário logado)
 - Teste unitário: POST /v1/comment (cria um comentário)
-- Teste unitário: Helper `duration` (converte uma duração em formato "human readable" para número)
-- Teste unitário: Helper `slugify` (cria uma slug a partir de um texto)
-- Teste unitário: Helper `toNumber` (converte um texto para número)
 - Teste unitário: Helper `findIdeais` (busca as matérias ideais de um período)
 
 ### Ciclo 3
@@ -31,11 +29,14 @@
 - Teste unitário: Helper `pickFields` (filtra informações de maneira genérica)
 - Teste unitário: Helper `parseError` (lida com todos os erros da aplicação)
 - Teste unitário: Helper `resolveProfessor` (busca professor em uma lista de professores)
+- Teste unitário: Helper `duration` (converte uma duração em formato "human readable" para número) -> [PR](https://github.com/ufabc-next/ufabc-next-server/pull/105)
+- Teste unitário: Helper `slugify` (cria uma slug a partir de um texto) -> [PR](https://github.com/ufabc-next/ufabc-next-server/pull/105)
+- Teste unitário: Helper `toNumber` (converte um texto para número) -> [PR](https://github.com/ufabc-next/ufabc-next-server/pull/105)
 
 ### Ciclo 4
 - ...
 - ...
-- ...
+- Teste unitário: Validate `teachers` (verifica se há algum erro nas informações de disciplinas recuperadas) -> [PR](https://github.com/ufabc-next/ufabc-next-server/pull/111)
 
 ## Resultado final
 - Projeto está preparado para receber novos testes unitários e rodar toda a esteira a cada commit
