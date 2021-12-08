@@ -38,7 +38,7 @@
 ### Ciclo 4
 - ...
 - ...
-- Teste unitário: Validate `teachers` (verifica se há algum erro nas informações de disciplinas recuperadas) -> [PR](https://github.com/ufabc-next/ufabc-next-server/pull/111)
+- Teste unitário: Validate `teachers` (verifica se há algum erro nas informações de disciplinas recuperadas) -> [PR](https://github.com/ufabc-next/ufabc-next-server/pull/112)
 
 ## Resultado final
 - Projeto está preparado para receber novos testes unitários e rodar toda a esteira a cada commit
