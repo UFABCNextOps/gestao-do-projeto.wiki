@@ -11,3 +11,8 @@
 - Foi criado testes unitários para um helper que lida com os erros do projeto: https://trello.com/c/80x8xDj8/20-adicionar-teste-unit%C3%A1rio-para-helpers-parse-errorjs
 - Revisão dos outros PRs
 - Nivelamento sobre JavaScript e testes unitários com o time
+
+## Sprint 3
+- Construção da apresentação final
+- Revisão dos outros PRs
+- Nivelamento sobre JavaScript e testes unitários com o time
