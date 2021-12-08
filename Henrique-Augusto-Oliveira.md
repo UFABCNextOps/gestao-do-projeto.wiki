@@ -10,7 +10,7 @@
 ## Sprint 3
 - Correção de teste findIdeais, que possuía erro de implementação
 - Aprendizado de Javascript junto com o time
-- Implementação de teste unitário helpers/transform/resolveProfessor (não finalizado)
+- Implementação de teste unitário helpers/transform/resolveProfessor
 
 ## Sprint 4
 - Elaboração da apresentação final junto com a equipe
