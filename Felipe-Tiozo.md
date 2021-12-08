@@ -6,3 +6,8 @@
 - Foi criado testes unitários para o endpoint de criação de comentários: https://trello.com/c/xp6oZJs0/2-criar-teste-para-o-endpoint-post-v1-comment
 - Revisão dos outros PRs
 - Nivelamento sobre JavaScript e testes unitários com o Henrique e o Vitor para auxiliar eles no desenvolvimento dos testes
+
+## Sprint 3
+- Foi criado testes unitários para um helper que lida com os erros do projeto: https://trello.com/c/80x8xDj8/20-adicionar-teste-unit%C3%A1rio-para-helpers-parse-errorjs
+- Revisão dos outros PRs
+- Nivelamento sobre JavaScript e testes unitários com o time
