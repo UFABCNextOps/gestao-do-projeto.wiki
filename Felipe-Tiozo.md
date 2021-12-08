@@ -12,7 +12,7 @@
 - Revisão dos outros PRs
 - Nivelamento sobre JavaScript e testes unitários com o time
 
-## Sprint 3
+## Sprint 4
 - Construção da apresentação final
 - Revisão dos outros PRs
 - Nivelamento sobre JavaScript e testes unitários com o time
