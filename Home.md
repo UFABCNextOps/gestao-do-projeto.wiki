@@ -19,3 +19,7 @@ Segunda das 19h às 23h, Quinta das 19h às 21h
 Terça e quinta das 21h as 23h
 - [Vitor Diricio](https://github.com/UFABCNextOps/gestao-do-projeto/wiki/Vitor-Diricio):
 Terça e quinta das 21h as 23h
+
+# Resultados
+
+- [Apresentação]()
