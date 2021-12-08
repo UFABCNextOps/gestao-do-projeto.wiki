@@ -15,17 +15,19 @@
 - Bugs gerais que impossibilitavam testes unitários no repositório
 - Padrão para testes unitários
 - Tag de build no README.md
+- Configurar lint no projeto
+- Adição de template de PR -> [PR](https://github.com/ufabc-next/ufabc-next-server/pull/96)
 
 ### Ciclo 2
 - Resolver testes que já existiam e não funcionavam
-- Configuração dos testes unitários no github actions
-- Configuração do lint no github actions
+- Configuração dos testes unitários no github actions -> [PR](https://github.com/UFABCNextOps/ufabc-next-server/pull/6)
+- Configuração do lint no github actions -> [PR](https://github.com/UFABCNextOps/ufabc-next-server/pull/7)
 - Teste unitário: GET /v1/users/info (retorna informações do usuário logado)
 - Teste unitário: POST /v1/comment (cria um comentário)
 - Teste unitário: Helper `findIdeais` (busca as matérias ideais de um período)
 
 ### Ciclo 3
-- Teste unitário: Helper `coefficientes` (computa informações gerais sobre uma grade)
+- Teste unitário: Helper `coefficientes` (computa informações gerais sobre uma grade) -> [Commit](https://github.com/ufabc-next/ufabc-next-server/blob/bb4bb8cafc1ce4bc1280f3cd88a5b7782a50ee45/app/helpers/calculate/coefficients.spec.js)
 - Teste unitário: Helper `pickFields` (filtra informações de maneira genérica)
 - Teste unitário: Helper `parseError` (lida com todos os erros da aplicação)
 - Teste unitário: Helper `resolveProfessor` (busca professor em uma lista de professores)
