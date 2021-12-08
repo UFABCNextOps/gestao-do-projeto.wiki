@@ -36,9 +36,8 @@
 - Teste unitário: Helper `toNumber` (converte um texto para número) -> [PR](https://github.com/ufabc-next/ufabc-next-server/pull/105)
 
 ### Ciclo 4
-- ...
-- ...
 - Teste unitário: Validate `teachers` (verifica se há algum erro nas informações de disciplinas recuperadas) -> [PR](https://github.com/ufabc-next/ufabc-next-server/pull/112)
+- Teste unitário: Helper `pickles` (filtra informações de maneira genérica) -> [PR](https://github.com/ufabc-next/ufabc-next-server/pull/109)
 
 ## Resultado final
 - Projeto está preparado para receber novos testes unitários e rodar toda a esteira a cada commit
