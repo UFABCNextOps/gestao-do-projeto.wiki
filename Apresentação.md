@@ -31,4 +31,6 @@
 - ...
 
 ## Resultado final
-...
+- Implementação de testes unitários que não eram abordados no projeto, aumentando a cobertura de teste
+- Adição de template de Pull Request, a fim de estabelecer um modelo 
+- Adição de esteira de CI/CD com GitHub Actions, integrando com testes e novas regras de Lint
