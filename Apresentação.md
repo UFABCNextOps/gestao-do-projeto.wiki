@@ -39,9 +39,10 @@
 - Teste unitário: Validate `teachers` (verifica se há algum erro nas informações de disciplinas recuperadas) -> [PR](https://github.com/ufabc-next/ufabc-next-server/pull/112)
 - Teste unitário: Helper `pickles` (filtra informações de maneira genérica) -> [PR](https://github.com/ufabc-next/ufabc-next-server/pull/109)
 - Teste unitário: Helper `transformMatriculas` (mapeia o RA de cada aluno a uma matéria) -> [Commit](https://github.com/ufabc-next/ufabc-next-server/pull/110/commits/a46ab13acb12522a2586621974f739f735a87a78)
+- Teste unitário: Helper `throwMissingParameter` (auxilia no recebimento de informações da API) -> [PR][https://github.com/ufabc-next/ufabc-next-server/pull/113](https://github.com/ufabc-next/ufabc-next-server/pull/113)
 
 ## Resultado final
 - Projeto está preparado para receber novos testes unitários e rodar toda a esteira a cada commit
 - Adição de template de Pull Request, a fim de padronizar a contribuição de novas pessoas
 - Adição de esteira de CI/CD com GitHub Actions, integrando com testes e novas regras de Lint
-- Implementação de 12 testes unitários
+- Implementação de 14 testes unitários, com mais de 40 sub-testes
