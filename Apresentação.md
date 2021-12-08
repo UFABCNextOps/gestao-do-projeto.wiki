@@ -19,12 +19,12 @@
 - Adição de template de PR -> [PR](https://github.com/ufabc-next/ufabc-next-server/pull/96)
 
 ### Ciclo 2
-- Resolver testes que já existiam e não funcionavam
+- Resolver testes que já existiam e não funcionavam -> [PR] (https://github.com/ufabc-next/ufabc-next-server/pull/100)
 - Configuração dos testes unitários no github actions -> [PR](https://github.com/UFABCNextOps/ufabc-next-server/pull/6)
 - Configuração do lint no github actions -> [PR](https://github.com/UFABCNextOps/ufabc-next-server/pull/7)
-- Teste unitário: GET /v1/users/info (retorna informações do usuário logado)
-- Teste unitário: POST /v1/comment (cria um comentário)
-- Teste unitário: Helper `findIdeais` (busca as matérias ideais de um período)
+- Teste unitário: GET /v1/users/info (retorna informações do usuário logado) -> [PR](https://github.com/ufabc-next/ufabc-next-server/pull/99)
+- Teste unitário: POST /v1/comment (cria um comentário) -> [PR](https://github.com/ufabc-next/ufabc-next-server/pull/101)
+- Teste unitário: Helper `findIdeais` (busca as matérias ideais de um período) -> [PR](https://github.com/ufabc-next/ufabc-next-server/pull/102)
 
 ### Ciclo 3
 - Teste unitário: Helper `coefficientes` (computa informações gerais sobre uma grade) -> [Commit](https://github.com/ufabc-next/ufabc-next-server/blob/bb4bb8cafc1ce4bc1280f3cd88a5b7782a50ee45/app/helpers/calculate/coefficients.spec.js)
