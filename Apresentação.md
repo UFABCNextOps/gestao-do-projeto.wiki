@@ -1,7 +1,12 @@
 # Apresentação
 
-## Time
-...
+## Organização do time
+- Nos dividimos em sprints de duas semanas
+- A divisão de tarefas foi feita pelo [Trello](https://trello.com/b/uhx8pvWM/ufabc-next-devops)
+- Utilizamos um grupo do whatsapp para se comunicar no dia-a-dia e discord quando necessário
+- No inicio de cada sprint discutiamos qual teste cada um de nós queriamos fazer
+- O @felipetiozo foi responsável pela revisão dos PRs
+- Utilizou-se o projeto principal do [UFABC Next](https://github.com/ufabc-next/ufabc-next-server) no github por opção do time
 
 ## Ciclos
 
