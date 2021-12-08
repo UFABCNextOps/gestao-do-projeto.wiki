@@ -24,6 +24,7 @@
 - Teste unitário: Helper `duration` (converte uma duração em formato "human readable" para número)
 - Teste unitário: Helper `slugify` (cria uma slug a partir de um texto)
 - Teste unitário: Helper `toNumber` (converte um texto para número)
+- Teste unitário: Helper `findIdeais` (busca as matérias ideais de um período)
 
 ### Ciclo 3
 - Teste unitário: Helper `coefficientes` (computa informações gerais sobre uma grade)
