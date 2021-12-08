@@ -43,4 +43,4 @@
 - Projeto está preparado para receber novos testes unitários e rodar toda a esteira a cada commit
 - Adição de template de Pull Request, a fim de padronizar a contribuição de novas pessoas
 - Adição de esteira de CI/CD com GitHub Actions, integrando com testes e novas regras de Lint
-- Implementação de XX testes unitários, aumentando XX% de cobertura no projeto
+- Implementação de 12 testes unitários
