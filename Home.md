@@ -22,4 +22,4 @@ Terça e quinta das 21h as 23h
 
 # Resultados
 
-- [Apresentação]()
+- [Apresentação](https://github.com/UFABCNextOps/gestao-do-projeto/wiki/Apresenta%C3%A7%C3%A3o)
