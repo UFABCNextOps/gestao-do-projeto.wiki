@@ -8,3 +8,5 @@
 - Conversa com o Vitor e o Felipe a respeito de Javascript, visto que estava sendo uma dificuldade minha para elaboração dos testes. 
 
 ## Sprint 3
+- Correção de teste findIdeais, que possuía erro de implementação
+- Implementação de teste unitário helpers/transform/resolveProfessor
