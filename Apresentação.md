@@ -19,7 +19,7 @@
 - Adição de template de PR -> [PR](https://github.com/ufabc-next/ufabc-next-server/pull/96)
 
 ### Ciclo 2
-- Resolver testes que já existiam e não funcionavam -> [PR] (https://github.com/ufabc-next/ufabc-next-server/pull/100)
+- Resolver testes que já existiam e não funcionavam -> [PR](https://github.com/ufabc-next/ufabc-next-server/pull/100)
 - Configuração dos testes unitários no github actions -> [PR](https://github.com/UFABCNextOps/ufabc-next-server/pull/6)
 - Configuração do lint no github actions -> [PR](https://github.com/UFABCNextOps/ufabc-next-server/pull/7)
 - Teste unitário: GET /v1/users/info (retorna informações do usuário logado) -> [PR](https://github.com/ufabc-next/ufabc-next-server/pull/99)
@@ -28,9 +28,9 @@
 
 ### Ciclo 3
 - Teste unitário: Helper `coefficientes` (computa informações gerais sobre uma grade) -> [Commit](https://github.com/ufabc-next/ufabc-next-server/blob/bb4bb8cafc1ce4bc1280f3cd88a5b7782a50ee45/app/helpers/calculate/coefficients.spec.js)
-- Teste unitário: Helper `pickFields` (filtra informações de maneira genérica)
-- Teste unitário: Helper `parseError` (lida com todos os erros da aplicação)
-- Teste unitário: Helper `resolveProfessor` (busca professor em uma lista de professores)
+- Teste unitário: Helper `pickFields` (filtra informações de maneira genérica) -> [PR](https://github.com/ufabc-next/ufabc-next-server/pull/107)
+- Teste unitário: Helper `parseError` (lida com todos os erros da aplicação) -> [PR](https://github.com/ufabc-next/ufabc-next-server/pull/106)
+- Teste unitário: Helper `resolveProfessor` (busca professor em uma lista de professores) -> [PR](https://github.com/ufabc-next/ufabc-next-server/pull/110)
 - Teste unitário: Helper `duration` (converte uma duração em formato "human readable" para número) -> [PR](https://github.com/ufabc-next/ufabc-next-server/pull/105)
 - Teste unitário: Helper `slugify` (cria uma slug a partir de um texto) -> [PR](https://github.com/ufabc-next/ufabc-next-server/pull/105)
 - Teste unitário: Helper `toNumber` (converte um texto para número) -> [PR](https://github.com/ufabc-next/ufabc-next-server/pull/105)
