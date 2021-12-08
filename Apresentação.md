@@ -30,6 +30,7 @@
 - Teste unitário: Helper `coefficientes` (computa informações gerais sobre uma grade)
 - Teste unitário: Helper `pickFields` (filtra informações de maneira genérica)
 - Teste unitário: Helper `parseError` (lida com todos os erros da aplicação)
+- Teste unitário: Helper `resolveProfessor` (busca professor em uma lista de professores)
 
 ### Ciclo 4
 - ...
